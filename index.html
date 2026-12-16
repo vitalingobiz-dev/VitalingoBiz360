@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>حذف الحساب والبيانات — Vitalingo Biz 360</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+    h1 { margin-top: 0; font-size: 21px; color: #0f172a; }
+    h2 { font-size: 16px; margin-top: 22px; color: #0f172a; }
+    p, li { font-size: 14px; color: #475569; }
+    .notice {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #991b1b;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      margin: 14px 0;
+    }
+    .status {
+      display: none;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .status.ok {
+      display: block;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+    }
+    .status.err {
+      display: block;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #991b1b;
+    }
+    label.field-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 12px;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-top: 14px;
+      font-size: 13px;
+      color: #334155;
+      cursor: pointer;
+    }
+    button {
+      margin-top: 16px;
+      width: 100%;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 8px;
+      background: #dc2626;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    .section {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+    }
+    .en {
+      direction: ltr;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>طلب حذف الحساب والبيانات — Vitalingo Biz 360</h1>
+    <p>
+      وفقاً لسياسة Google Play، يمكنك حذف حسابك وبياناتك نهائياً من داخل التطبيق
+      (<strong>الملف الشخصي &gt; حذف الحساب</strong>) أو مباشرة عبر هذه الصفحة بتسجيل الدخول لتأكيد ملكية الحساب.
+    </p>
+
+    <div id="statusBox" class="status" role="alert"></div>
+
+    <div class="notice">
+      <strong>تنبيه مهم:</strong> تأكيد الحذف يؤدي إلى إزالة حسابك من نظام المصادقة، وملفك الشخصي، ونقاط XP، ولوحة المتصدرين، والأجهزة المرتبطة نهائياً. أما بلاغات المحتوى (post_reports) فتُزال منها بيانات الهوية (المعرّف والبريد) ويُحتفظ بنص البلاغ فقط لأغراض السلامة والإشراف.
+    </div>
+
+    <form id="deleteForm">
+      <label class="field-label" for="identifier">البريد الإلكتروني أو اسم المستخدم / Email or Username</label>
+      <input id="identifier" type="text" required autocomplete="username" placeholder="name@example.com" />
+
+      <label class="field-label" for="password">كلمة السر / Password</label>
+      <input id="password" type="password" required autocomplete="current-password" placeholder="••••••••" />
+
+      <label class="checkbox-row">
+        <input id="confirmCheck" type="checkbox" required />
+        <span>أؤكد أنني أرغب في حذف حسابي نهائياً وأفهم أنه لا يمكن التراجع عن هذا الإجراء.</span>
+      </label>
+
+      <button id="submitBtn" type="submit">تأكيد وحذف الحساب نهائياً / Permanently Delete Account</button>
+    </form>
+
+    <div class="section">
+      <h2>حسابات Google (بدون كلمة سر)</h2>
+      <p>
+        إذا أنشأت حسابك عبر <strong>تسجيل الدخول بـ Google</strong> دون تعيين كلمة سر، يُرجى استخدام خيار الحذف المباشر من داخل التطبيق:
+        <strong>الملف الشخصي &gt; حذف الحساب</strong>.
+      </p>
+    </div>
+
+    <div class="section en">
+      <h2>Account &amp; Data Deletion — Vitalingo Biz 360</h2>
+      <p>
+        To permanently delete your account from the web, sign in above with your registered email/username and password.
+        Your authentication record, profile, XP, leaderboard ranking, and linked devices will be permanently removed.
+        Content moderation reports (<code>post_reports</code>) are anonymized (user ID and email removed).
+      </p>
+      <p>
+        Accounts created solely with Google Sign-In can delete their account directly in the app under
+        <strong>Profile &gt; Delete Account</strong>.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const SUPABASE_URL = "https://sohfriyfjsnlgrvrzguc.supabase.co";
+    const SUPABASE_KEY = "PUT_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE";
+
+    const form = document.getElementById("deleteForm");
+    const statusBox = document.getElementById("statusBox");
+    const submitBtn = document.getElementById("submitBtn");
+
+    function showStatus(isOk, message) {
+      statusBox.className = "status " + (isOk ? "ok" : "err");
+      statusBox.textContent = message;
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      if (!SUPABASE_KEY || SUPABASE_KEY.includes("PUT_YOUR_")) {
+        showStatus(false, "إعدادات الصفحة غير مكتملة: يجب وضع المفتاح العام SUPABASE_KEY في الكود.");
+        return;
+      }
+
+      const identifier = document.getElementById("identifier").value.trim();
+      const password = document.getElementById("password").value;
+      const confirmed = document.getElementById("confirmCheck").checked;
+
+      if (!identifier || !password || !confirmed) {
+        showStatus(false, "يرجى إدخال البريد/اسم المستخدم وكلمة السر وتحديد مربع التأكيد.");
+        return;
+      }
+
+      submitBtn.disabled = true;
+      showStatus(true, "جارٍ التحقق من الحساب وتنفيذ الحذف...");
+
+      try {
+        const isEmail = identifier.includes("@");
+        const loginUrl = isEmail
+          ? `${SUPABASE_URL}/auth/v1/token?grant_type=password`
+          : `${SUPABASE_URL}/functions/v1/login-by-username`;
+
+        const loginPayload = isEmail
+          ? { email: identifier, password }
+          : { username: identifier, password };
+
+        const loginRes = await fetch(loginUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPABASE_KEY
+          },
+          body: JSON.stringify(loginPayload)
+        });
+
+        const loginData = await loginRes.json().catch(() => ({}));
+        if (!loginRes.ok || !loginData.access_token) {
+          if (loginRes.status === 429) {
+            showStatus(false, "محاولات كثيرة جداً. يرجى الانتظار قليلاً ثم المحاولة مرة أخرى.");
+          } else {
+            showStatus(false, "بيانات الدخول غير صحيحة أو الحساب غير مؤكد. / Invalid credentials.");
+          }
+          return;
+        }
+
+        const deleteRes = await fetch(`${SUPABASE_URL}/functions/v1/delete-account`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPABASE_KEY,
+            "Authorization": `Bearer ${loginData.access_token}`
+          },
+          body: "{}"
+        });
+
+        const deleteData = await deleteRes.json().catch(() => ({}));
+        if (deleteRes.ok && deleteData.ok) {
+          form.reset();
+          showStatus(true, "تم حذف حسابك وجميع بياناتك المرتبطة نهائياً. / Your account has been permanently deleted.");
+          return;
+        }
+
+        const errCode = deleteData.error || "";
+        if (deleteRes.status === 403 || errCode === "PROTECTED_ACCOUNT") {
+          showStatus(false, "هذا الحساب محمي ولا يمكن حذفه آلياً. / Protected account.");
+        } else if (deleteRes.status === 429 || errCode === "RATE_LIMITED") {
+          showStatus(false, "محاولات متكررة. يرجى الانتظار قليلاً قبل إعادة المحاولة.");
+        } else {
+          showStatus(false, "تعذر إتمام الحذف حالياً. يرجى المحاولة لاحقاً. / Account deletion failed.");
+        }
+      } catch (_err) {
+        showStatus(false, "تعذر الاتصال بالخادم. تحقق من اتصال الإنترنت وحاول مجدداً.");
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
