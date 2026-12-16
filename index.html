@@ -160,7 +160,7 @@
 
   <script>
     const SUPABASE_URL = "https://sohfriyfjsnlgrvrzguc.supabase.co";
-    const SUPABASE_KEY = "PUT_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE";
+    const SUPABASE_KEY = "sb_publishable_RKOTiIbm0ARZsYzEAdXBdw_SYxlsNg3";
 
     const form = document.getElementById("deleteForm");
     const statusBox = document.getElementById("statusBox");
@@ -173,11 +173,6 @@
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
-
-      if (!SUPABASE_KEY || SUPABASE_KEY.includes("PUT_YOUR_")) {
-        showStatus(false, "إعدادات الصفحة غير مكتملة: يجب وضع المفتاح العام SUPABASE_KEY في الكود.");
-        return;
-      }
 
       const identifier = document.getElementById("identifier").value.trim();
       const password = document.getElementById("password").value;
