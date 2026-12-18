@@ -4,148 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
-  <title>طلب حذف الحساب والبيانات — Vitalingo Biz 360</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 20px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #f8fafc;
-      color: #0f172a;
-      line-height: 1.7;
-    }
-    .container {
-      max-width: 640px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 14px;
-      padding: 24px;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
-    }
-    .topbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 16px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid #e2e8f0;
-    }
-    .brand {
-      font-size: 14px;
-      font-weight: 700;
-      color: #1e293b;
-    }
-    .lang-switcher {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .lang-btn {
-      width: auto;
-      margin: 0;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid #cbd5e1;
-      background: #f8fafc;
-      color: #334155;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .lang-btn.active {
-      background: #0f172a;
-      color: #ffffff;
-      border-color: #0f172a;
-    }
-    h1 { margin-top: 0; font-size: 21px; color: #0f172a; }
-    h2 { font-size: 16px; margin-top: 22px; color: #0f172a; }
-    p { font-size: 14px; color: #475569; }
-    .notice {
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      color: #991b1b;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 13px;
-      margin: 14px 0;
-    }
-    .status {
-      display: none;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 14px;
-      margin-bottom: 16px;
-    }
-    .status.ok {
-      display: block;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      color: #065f46;
-    }
-    .status.err {
-      display: block;
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      color: #991b1b;
-    }
-    label.field-label {
-      display: block;
-      font-size: 13px;
-      font-weight: 600;
-      margin-top: 12px;
-      margin-bottom: 6px;
-      color: #0f172a;
-    }
-    input[type="text"],
-    input[type="password"] {
-      width: 100%;
-      padding: 11px 12px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      font-size: 14px;
-      background: #ffffff;
-      color: #0f172a;
-    }
-    .checkbox-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      margin-top: 14px;
-      font-size: 13px;
-      color: #334155;
-      cursor: pointer;
-    }
-    .checkbox-row input[type="checkbox"] {
-      margin-top: 4px;
-      flex-shrink: 0;
-    }
-    .submit-btn {
-      margin-top: 16px;
-      width: 100%;
-      padding: 12px 16px;
-      border: none;
-      border-radius: 8px;
-      background: #dc2626;
-      color: #ffffff;
-      font-size: 15px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .submit-btn:disabled {
-      opacity: 0.6;
-      cursor: not-allowed;
-    }
-    .section {
-      margin-top: 22px;
-      padding-top: 16px;
-      border-top: 1px solid #e2e8f0;
-    }
-  </style>
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://sohfriyfjsnlgrvrzguc.supabase.co; form-action 'self'; object-src 'none'; base-uri 'none';"
+  />
+  <title>Vitalingo Biz 360</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
 </head>
 <body>
   <div class="container">
@@ -161,265 +26,69 @@
     <h1 id="pageTitle"></h1>
     <p id="pageIntro"></p>
 
-    <div id="statusBox" class="status" role="alert"></div>
+    <div id="statusBox" class="status hidden" role="alert"></div>
 
-    <div id="noticeBox" class="notice"></div>
+    <!-- مسار 1: حذف الحساب والبيانات (الافتراضي) -->
+    <div id="deleteView">
+      <div id="noticeBox" class="notice"></div>
 
-    <form id="deleteForm">
-      <label id="identifierLabel" class="field-label" for="identifier"></label>
-      <input id="identifier" type="text" required autocomplete="username" />
+      <form id="deleteForm" autocomplete="off">
+        <label id="identifierLabel" class="field-label" for="identifier"></label>
+        <input id="identifier" type="text" required autocomplete="username" />
 
-      <label id="passwordLabel" class="field-label" for="password"></label>
-      <input id="password" type="password" required autocomplete="current-password" placeholder="••••••••" />
+        <label id="passwordLabel" class="field-label" for="password"></label>
+        <input id="password" type="password" required autocomplete="current-password" placeholder="••••••••" />
 
-      <label class="checkbox-row">
-        <input id="confirmCheck" type="checkbox" required />
-        <span id="confirmText"></span>
-      </label>
+        <label class="checkbox-row">
+          <input id="confirmCheck" type="checkbox" required />
+          <span id="confirmText"></span>
+        </label>
 
-      <button id="submitBtn" class="submit-btn" type="submit"></button>
-    </form>
+        <button id="submitBtn" class="submit-btn" type="submit"></button>
+      </form>
 
-    <div class="section">
-      <h2 id="googleTitle"></h2>
-      <p id="googleDesc"></p>
+      <div class="section">
+        <h2 id="googleTitle"></h2>
+        <p id="googleDesc"></p>
+      </div>
+    </div>
+
+    <!-- مسار 2: استعادة كلمة المرور -->
+    <div id="recoveryView" class="hidden">
+      <div id="recoveryHint" class="info-box"></div>
+
+      <form id="recoveryForm" autocomplete="off">
+        <label id="newPasswordLabel" class="field-label" for="newPassword"></label>
+        <input
+          id="newPassword"
+          type="password"
+          required
+          minlength="8"
+          maxlength="72"
+          autocomplete="new-password"
+          placeholder="••••••••"
+        />
+
+        <label id="confirmPasswordLabel" class="field-label" for="confirmPassword"></label>
+        <input
+          id="confirmPassword"
+          type="password"
+          required
+          minlength="8"
+          maxlength="72"
+          autocomplete="new-password"
+          placeholder="••••••••"
+        />
+
+        <button id="recoverySubmitBtn" class="primary-btn" type="submit"></button>
+      </form>
+    </div>
+
+    <!-- مسار 3: تأكيد البريد الإلكتروني عند التسجيل -->
+    <div id="signupView" class="hidden">
+      <div id="signupDesc" class="info-box"></div>
+      <button id="signupConfirmBtn" class="primary-btn hidden" type="button"></button>
     </div>
   </div>
-
-  <script>
-    const SUPABASE_URL = "https://sohfriyfjsnlgrvrzguc.supabase.co";
-    const SUPABASE_KEY = "sb_publishable_RKOTiIbm0ARZsYzEAdXBdw_SYxlsNg3";
-
-    const TRANSLATIONS = {
-      ar: {
-        dir: "rtl",
-        docTitle: "طلب حذف الحساب والبيانات — Vitalingo Biz 360",
-        pageTitle: "طلب حذف الحساب والبيانات — Vitalingo Biz 360",
-        pageIntro: "وفقاً لسياسة Google Play، يمكنك حذف حسابك وبياناتك نهائياً من داخل التطبيق (الملف الشخصي > حذف الحساب) أو مباشرة عبر هذه الصفحة بتسجيل الدخول لتأكيد ملكية الحساب.",
-        notice: "تنبيه مهم: تأكيد الحذف يؤدي إلى إزالة حسابك من نظام المصادقة، وملفك الشخصي، ونقاط XP، ولوحة المتصدرين، والأجهزة المرتبطة نهائياً. أما بلاغات المحتوى (post_reports) فتُزال منها بيانات الهوية (المعرّف والبريد) ويُحتفظ بنص البلاغ فقط لأغراض السلامة والإشراف.",
-        identifierLabel: "البريد الإلكتروني أو اسم المستخدم",
-        identifierPlaceholder: "name@example.com",
-        passwordLabel: "كلمة السر",
-        confirmText: "أؤكد أنني أرغب في حذف حسابي نهائياً وأفهم أنه لا يمكن التراجع عن هذا الإجراء.",
-        submitBtn: "تأكيد وحذف الحساب نهائياً",
-        googleTitle: "حسابات Google (بدون كلمة سر)",
-        googleDesc: "إذا أنشأت حسابك عبر تسجيل الدخول بـ Google دون تعيين كلمة سر، يُرجى استخدام خيار الحذف المباشر من داخل التطبيق: الملف الشخصي > حذف الحساب.",
-        errMissingFields: "يرجى إدخال البريد الإلكتروني أو اسم المستخدم وكلمة السر وتحديد مربع التأكيد.",
-        statusWorking: "جارٍ التحقق من الحساب وتنفيذ الحذف...",
-        errRateLimitLogin: "محاولات كثيرة جداً. يرجى الانتظار قليلاً ثم المحاولة مرة أخرى.",
-        errInvalidCreds: "بيانات الدخول غير صحيحة أو أن البريد الإلكتروني غير مؤكد بعد.",
-        statusDeleted: "تم حذف حسابك وجميع بياناتك المرتبطة نهائياً.",
-        errProtected: "هذا الحساب محمي ولا يمكن حذفه آلياً.",
-        errRateLimitDelete: "محاولات متكررة. يرجى الانتظار قليلاً قبل إعادة المحاولة.",
-        errDeleteFailed: "تعذر إتمام الحذف حالياً. يرجى المحاولة لاحقاً.",
-        errNetwork: "تعذر الاتصال بالخادم. تحقق من اتصال الإنترنت وحاول مجدداً."
-      },
-      fr: {
-        dir: "ltr",
-        docTitle: "Suppression du compte et des données — Vitalingo Biz 360",
-        pageTitle: "Demande de suppression de compte — Vitalingo Biz 360",
-        pageIntro: "Conformément à la politique de Google Play, vous pouvez supprimer définitivement votre compte et vos données depuis l'application (Profil > Supprimer le compte) ou directement ici en vous connectant pour confirmer votre identité.",
-        notice: "Avertissement important : la confirmation entraîne la suppression définitive de votre compte d'authentification, de votre profil, de vos points XP, du classement et de vos appareils liés. Les signalements de contenu (post_reports) sont anonymisés (identifiant et e-mail supprimés) ; seul le texte du signalement est conservé pour la modération et la sécurité.",
-        identifierLabel: "Adresse e-mail ou nom d'utilisateur",
-        identifierPlaceholder: "nom@exemple.com",
-        passwordLabel: "Mot de passe",
-        confirmText: "Je confirme vouloir supprimer définitivement mon compte et je comprends que cette action est irréversible.",
-        submitBtn: "Confirmer et supprimer le compte définitivement",
-        googleTitle: "Comptes Google (sans mot de passe)",
-        googleDesc: "Si vous avez créé votre compte via Google Sign-In sans définir de mot de passe, veuillez utiliser la suppression directe dans l'application : Profil > Supprimer le compte.",
-        errMissingFields: "Veuillez saisir votre e-mail ou nom d'utilisateur, votre mot de passe et cocher la case de confirmation.",
-        statusWorking: "Vérification du compte et suppression en cours...",
-        errRateLimitLogin: "Trop de tentatives. Veuillez patienter quelques instants avant de réessayer.",
-        errInvalidCreds: "Identifiants incorrects ou adresse e-mail non confirmée.",
-        statusDeleted: "Votre compte et toutes vos données associées ont été supprimés définitivement.",
-        errProtected: "Ce compte est protégé et ne peut pas être supprimé automatiquement.",
-        errRateLimitDelete: "Tentatives répétées. Veuillez patienter avant de réessayer.",
-        errDeleteFailed: "Impossible de terminer la suppression pour le moment. Veuillez réessayer plus tard.",
-        errNetwork: "Erreur de connexion au serveur. Vérifiez votre connexion Internet et réessayez."
-      },
-      en: {
-        dir: "ltr",
-        docTitle: "Account & Data Deletion — Vitalingo Biz 360",
-        pageTitle: "Account & Data Deletion Request — Vitalingo Biz 360",
-        pageIntro: "In accordance with Google Play policy, you can permanently delete your account and associated data from inside the app (Profile > Delete Account) or directly on this page by signing in to verify ownership.",
-        notice: "Important notice: confirming deletion permanently removes your authentication record, profile, XP, leaderboard ranking, and linked devices. Content moderation reports (post_reports) are anonymized (user ID and email removed), retaining only the report text for safety and moderation.",
-        identifierLabel: "Email address or username",
-        identifierPlaceholder: "name@example.com",
-        passwordLabel: "Password",
-        confirmText: "I confirm that I want to permanently delete my account and understand this action cannot be undone.",
-        submitBtn: "Confirm and Permanently Delete Account",
-        googleTitle: "Google Sign-In Accounts (no password)",
-        googleDesc: "If you created your account using Google Sign-In without setting a password, please delete your account directly inside the app under Profile > Delete Account.",
-        errMissingFields: "Please enter your email or username, password, and check the confirmation box.",
-        statusWorking: "Verifying account and deleting data...",
-        errRateLimitLogin: "Too many attempts. Please wait a moment and try again.",
-        errInvalidCreds: "Invalid login credentials or email not confirmed yet.",
-        statusDeleted: "Your account and all associated data have been permanently deleted.",
-        errProtected: "This account is protected and cannot be deleted automatically.",
-        errRateLimitDelete: "Too many deletion requests. Please wait a moment and try again.",
-        errDeleteFailed: "Unable to complete deletion right now. Please try again later.",
-        errNetwork: "Could not reach the server. Check your internet connection and try again."
-      }
-    };
-
-    function detectInitialLanguage() {
-      try {
-        const params = new URLSearchParams(window.location.search);
-        const qLang = (params.get("lang") || "").trim().toLowerCase().slice(0, 2);
-        if (qLang && TRANSLATIONS[qLang]) return qLang;
-      } catch (_) {}
-
-      try {
-        const saved = localStorage.getItem("vitalingo_delete_lang");
-        if (saved && TRANSLATIONS[saved]) return saved;
-      } catch (_) {}
-
-      const browserLangs = Array.isArray(navigator.languages) && navigator.languages.length > 0
-        ? navigator.languages
-        : [navigator.language || "en"];
-
-      for (const raw of browserLangs) {
-        const code = String(raw || "").trim().toLowerCase().slice(0, 2);
-        if (TRANSLATIONS[code]) return code;
-      }
-      return "en";
-    }
-
-    let currentLang = detectInitialLanguage();
-    let lastStatusState = null; // { isOk: boolean, key: string }
-
-    const form = document.getElementById("deleteForm");
-    const statusBox = document.getElementById("statusBox");
-    const submitBtn = document.getElementById("submitBtn");
-    const langButtons = document.querySelectorAll(".lang-btn");
-
-    function showStatus(isOk, key) {
-      lastStatusState = { isOk, key };
-      statusBox.className = "status " + (isOk ? "ok" : "err");
-      statusBox.textContent = TRANSLATIONS[currentLang][key];
-    }
-
-    function applyLanguage(lang, persistChoice) {
-      if (!TRANSLATIONS[lang]) lang = "en";
-      currentLang = lang;
-      const t = TRANSLATIONS[lang];
-
-      if (persistChoice) {
-        try {
-          localStorage.setItem("vitalingo_delete_lang", lang);
-        } catch (_) {}
-      }
-
-      document.documentElement.lang = lang;
-      document.documentElement.dir = t.dir;
-      document.title = t.docTitle;
-
-      document.getElementById("pageTitle").textContent = t.pageTitle;
-      document.getElementById("pageIntro").textContent = t.pageIntro;
-      document.getElementById("noticeBox").textContent = t.notice;
-      document.getElementById("identifierLabel").textContent = t.identifierLabel;
-      document.getElementById("identifier").placeholder = t.identifierPlaceholder;
-      document.getElementById("passwordLabel").textContent = t.passwordLabel;
-      document.getElementById("confirmText").textContent = t.confirmText;
-      document.getElementById("submitBtn").textContent = t.submitBtn;
-      document.getElementById("googleTitle").textContent = t.googleTitle;
-      document.getElementById("googleDesc").textContent = t.googleDesc;
-
-      langButtons.forEach((btn) => {
-        const active = btn.getAttribute("data-lang") === lang;
-        btn.classList.toggle("active", active);
-        btn.setAttribute("aria-pressed", active ? "true" : "false");
-      });
-
-      if (lastStatusState) {
-        statusBox.className = "status " + (lastStatusState.isOk ? "ok" : "err");
-        statusBox.textContent = t[lastStatusState.key];
-      }
-    }
-
-    langButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        applyLanguage(btn.getAttribute("data-lang"), true);
-      });
-    });
-
-    applyLanguage(currentLang, false);
-
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-
-      const identifier = document.getElementById("identifier").value.trim();
-      const password = document.getElementById("password").value;
-      const confirmed = document.getElementById("confirmCheck").checked;
-
-      if (!identifier || !password || !confirmed) {
-        showStatus(false, "errMissingFields");
-        return;
-      }
-
-      submitBtn.disabled = true;
-      showStatus(true, "statusWorking");
-
-      try {
-        const isEmail = identifier.includes("@");
-        const loginUrl = isEmail
-          ? `${SUPABASE_URL}/auth/v1/token?grant_type=password`
-          : `${SUPABASE_URL}/functions/v1/login-by-username`;
-
-        const loginPayload = isEmail
-          ? { email: identifier, password }
-          : { username: identifier, password };
-
-        const loginRes = await fetch(loginUrl, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "apikey": SUPABASE_KEY
-          },
-          body: JSON.stringify(loginPayload)
-        });
-
-        const loginData = await loginRes.json().catch(() => ({}));
-        if (!loginRes.ok || !loginData.access_token) {
-          if (loginRes.status === 429) {
-            showStatus(false, "errRateLimitLogin");
-          } else {
-            showStatus(false, "errInvalidCreds");
-          }
-          return;
-        }
-
-        const deleteRes = await fetch(`${SUPABASE_URL}/functions/v1/delete-account`, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "apikey": SUPABASE_KEY,
-            "Authorization": `Bearer ${loginData.access_token}`
-          },
-          body: "{}"
-        });
-
-        const deleteData = await deleteRes.json().catch(() => ({}));
-        if (deleteRes.ok && deleteData.ok) {
-          form.reset();
-          showStatus(true, "statusDeleted");
-          return;
-        }
-
-        const errCode = deleteData.error || "";
-        if (deleteRes.status === 403 || errCode === "PROTECTED_ACCOUNT") {
-          showStatus(false, "errProtected");
-        } else if (deleteRes.status === 429 || errCode === "RATE_LIMITED") {
-          showStatus(false, "errRateLimitDelete");
-        } else {
-          showStatus(false, "errDeleteFailed");
-        }
-      } catch (_err) {
-        showStatus(false, "errNetwork");
-      } finally {
-        submitBtn.disabled = false;
-      }
-    });
-  </script>
 </body>
 </html>
