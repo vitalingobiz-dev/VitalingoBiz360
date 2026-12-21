@@ -59,7 +59,7 @@
       signupConfirmPrompt: "اضغط على الزر أدناه لإكمال تأكيد بريدك الإلكتروني.",
       signupConfirmBtn: "تأكيد البريد الإلكتروني",
       statusSignupWorking: "جارٍ تأكيد البريد الإلكتروني...",
-      statusEmailConfirmed: "تم تأكيد بريدك الإلكتروني بنجاح. يمكنك الآن تسجيل الدخول داخل التطبيق.",
+      statusEmailConfirmed: "تم تأكيد بريدك الإلكتروني بنجاح. يمكنك الآن العودة إلى التطبيق والضغط على زر التحديث.",
       errSignupFailed: "تعذر تأكيد البريد الإلكتروني؛ قد يكون الرابط منتهي الصلاحية أو مُستخدم مسبقاً.",
 
       errAuthLinkInvalid: "الرابط غير صالح أو منتهي الصلاحية.",
@@ -111,7 +111,7 @@
       signupConfirmPrompt: "Cliquez sur le bouton ci-dessous pour finaliser la confirmation de votre adresse e-mail.",
       signupConfirmBtn: "Confirmer mon adresse e-mail",
       statusSignupWorking: "Confirmation de l'e-mail en cours...",
-      statusEmailConfirmed: "Votre adresse e-mail est confirmée. Vous pouvez maintenant vous connecter dans l'application.",
+      statusEmailConfirmed: "Votre adresse e-mail est confirmée. Retournez dans l'application et actualisez le statut.",
       errSignupFailed: "Impossible de confirmer l'e-mail ; le lien est peut-être expiré ou déjà utilisé.",
 
       errAuthLinkInvalid: "Lien invalide ou expiré.",
@@ -163,7 +163,7 @@
       signupConfirmPrompt: "Click the button below to complete your email verification.",
       signupConfirmBtn: "Confirm Email Address",
       statusSignupWorking: "Confirming your email address...",
-      statusEmailConfirmed: "Your email has been confirmed. You can now sign in inside the app.",
+      statusEmailConfirmed: "Your email has been confirmed. Return to the app and tap refresh.",
       errSignupFailed: "Unable to confirm email; this link may be expired or already used.",
 
       errAuthLinkInvalid: "Invalid or expired link.",
@@ -231,6 +231,7 @@
   let recoveryTokenHash = null;
   let signupTokenHash = null;
   let signupType = "signup";
+  let customVerifyToken = null;
 
   const statusBox = document.getElementById("statusBox");
   const deleteView = document.getElementById("deleteView");
@@ -344,11 +345,12 @@
   const urlErrorCode = (hashParams.get("error_code") || searchParams.get("error_code") || "").toLowerCase();
   const hashAccessToken = hashParams.get("access_token");
   const tokenHash = searchParams.get("token_hash");
+  const verifyToken = searchParams.get("verify_token");
   const pkceCode = searchParams.get("code");
   const authType = (hashParams.get("type") || searchParams.get("type") || "").toLowerCase();
 
   const hasAuthArtifacts = Boolean(
-    urlError || urlErrorCode || hashAccessToken || tokenHash || pkceCode || authType || rawHash
+    urlError || urlErrorCode || hashAccessToken || tokenHash || verifyToken || pkceCode || authType || rawHash
   );
   if (hasAuthArtifacts) {
     cleanBrowserUrl(preservedLang);
@@ -359,6 +361,11 @@
     applyLanguage(currentLang, false);
     const errKey = urlErrorCode === "otp_expired" ? "errRecoveryExpired" : "errAuthLinkInvalid";
     showStatus(false, errKey);
+  } else if (verifyToken) {
+    customVerifyToken = verifyToken;
+    setMode("signup");
+    applyLanguage(currentLang, false);
+    signupConfirmBtn.classList.remove("hidden");
   } else if (authType === "recovery" && (hashAccessToken || tokenHash)) {
     recoveryAccessToken = hashAccessToken || null;
     recoveryTokenHash = tokenHash || null;
@@ -569,6 +576,42 @@
   });
 
   signupConfirmBtn.addEventListener("click", async () => {
+    if (customVerifyToken) {
+      signupConfirmBtn.disabled = true;
+      showStatus(true, "statusSignupWorking");
+
+      try {
+        const res = await fetch(`${SUPABASE_URL}/functions/v1/confirm-email-verification`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPABASE_KEY
+          },
+          body: JSON.stringify({ token: customVerifyToken })
+        });
+        const data = await res.json().catch(() => ({}));
+        customVerifyToken = null;
+
+        if (!res.ok || !data.ok) {
+          if (res.status === 429) {
+            showStatus(false, "errRateLimitDelete");
+          } else {
+            showStatus(false, "errSignupFailed");
+          }
+          return;
+        }
+
+        signupDesc.classList.add("hidden");
+        signupConfirmBtn.classList.add("hidden");
+        showStatus(true, "statusEmailConfirmed");
+      } catch (_err) {
+        showStatus(false, "errNetwork");
+      } finally {
+        signupConfirmBtn.disabled = false;
+      }
+      return;
+    }
+
     if (!signupTokenHash) {
       showStatus(false, "errSignupFailed");
       return;
