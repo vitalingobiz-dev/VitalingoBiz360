@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Vitalingo Biz 360</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --border: #334155;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --primary: #2563eb;
+        --border: #e2e8f0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      direction: ltr;
+    }
+    .lang-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.6rem; }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); word-break: break-word; }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Vitalingo Biz 360</div>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="ar" onclick="setLang('ar')">العربية</button>
+        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">Français</button>
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <!-- ARABIC -->
+      <section id="sec-ar" class="lang-section active" lang="ar" dir="rtl">
+        <h1>سياسة الخصوصية لتطبيق Vitalingo Biz 360</h1>
+        <p class="meta">
+          <strong>تاريخ آخر تحديث:</strong> 23 ديسمبر 2026<br />
+          <strong>البريد الإلكتروني للتواصل:</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>
+        </p>
+        <p>توضّح سياسة الخصوصية هذه كيفية جمع تطبيق <strong>Vitalingo Biz 360</strong> للمعلومات واستخدامها وحمايتها والاحتفاظ بها عند استخدامك للتطبيق وخدماته.</p>
+
+        <h2>1. البيانات التي نجمعها</h2>
+        <ul>
+          <li><strong>بيانات الحساب والمصادقة:</strong> عند إنشاء حساب أو تسجيل الدخول عبر البريد الإلكتروني وكلمة المرور أو عبر <strong>Google Sign-In</strong>، نعالج اسم المستخدم، والبريد الإلكتروني، ومعرّف المستخدم لإدارة حسابك وتأمين تسجيل الدخول عبر <strong>Supabase</strong> (الآلية النشطة الأساسية للمصادقة وقواعد البيانات والمزامنة).</li>
+          <li><strong>نقاط الخبرة والرتبة ولوحة الترتيب:</strong> <strong>لا نقوم بتخزين تقدمك الدراسي التفصيلي</strong>؛ نكتفي بتسجيل <strong>نقاط الخبرة (XP) والرتبة</strong> في <strong>Supabase</strong>. يُعرض اسم المستخدم ونقاط الخبرة والرتبة في لوحة الترتيب داخل التطبيق لبقية المستخدمين.</li>
+          <li><strong>إدارة الأجهزة المرتبطة بالحساب:</strong> لحماية الحسابات من الاستخدام غير المصرح به، نسجّل الأجهزة النشطة المرتبطة بالحساب في <strong>Supabase</strong> (<strong>بحد أقصى 3 أجهزة لكل حساب</strong>)، ويشمل ذلك معرّف الجهاز وطراز الهاتف ووقت آخر نشاط.</li>
+          <li><strong>التخزين المحلي على الجهاز:</strong> تُحفظ التفضيلات والإشارات المرجعية ومجلدات <strong>البطاقات التعليمية (Flashcards)</strong> والأخبار وعروض الشغل المحفوظة في المفضلة محلياً على جهازك.</li>
+        </ul>
+
+        <h2>2. المحتوى التعليمي والكتب والذكاء الاصطناعي</h2>
+        <ul>
+          <li><strong>نطاق المحتوى:</strong> يشمل التطبيق <strong>منشورات وأسئلة وكتباً تعليمية وبطاقات تعليمية</strong> في نطاق <strong>تعليم اللغات والاقتصاد</strong>.</li>
+          <li><strong>المحتوى المولّد بالذكاء الاصطناعي:</strong> قد يتم إعداد أو توليد أو ترجمة جزء من المحتوى التعليمي داخل التطبيق باستخدام تقنيات <strong>الذكاء الاصطناعي</strong>.</li>
+          <li><strong>الكتب والمراجع:</strong> الكتب المتاحة في مكتبة التطبيق هي <strong>كتب ومراجع مسموح باستخدامها تجارياً وتعليمياً</strong>. إذا كان لديك أي اعتراض يتعلق بحقوق الملكية الفكرية، يرجى مراسلتنا على <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a> لمراجعته وإزالته عند الاقتضاء.</li>
+          <li><strong>ميزات الذكاء الاصطناعي التفاعلية ومفاتيح API الخاصة بك:</strong> عند تفعيل ميزات الترجمة أو الشرح أو <strong>أيقونة الكاميرا AI في قارئ الكتب/PDF</strong> (التي تلتقط الجزء المعروض فقط دون تصوير الشاشة خارج التطبيق)، يُرسل النص أو الصورة مباشرةً من جهازك عبر اتصال مشفّر <strong>HTTPS</strong> إلى مزوّد الخدمة الذي اخترته بنفسك (مثل Google Gemini أو OpenAI أو Groq أو Anthropic أو مزوّد مخصّص). تُشفَّر مفاتيح API الخاصة بك وتُحفظ <strong>محلياً على جهازك فقط</strong> باستخدام <strong>Android KeyStore (AES-256-GCM)</strong>، ولا تُرسل أبداً إلى خوادمنا أو إلى <strong>Supabase</strong>. كما يستخدم التطبيق أدوات <strong>Google ML Kit</strong> للتعرّف على اللغة والترجمة المحلية واستخراج النص، ومحرك القراءة الصوتية (<strong>TTS</strong>) المتاح على جهازك.</li>
+        </ul>
+
+        <h2>3. الأخبار وعروض الشغل (خلاصات RSS والروابط الخارجية)</h2>
+        <ul>
+          <li>يعرض التطبيق <strong>الأخبار الاقتصادية والتقنية والعالمية</strong> و<strong>عروض الشغل عن بُعد</strong>، تُجلب عبر <strong>خلاصات RSS عامة</strong> عبر اتصال مشفّر <strong>HTTPS</strong> من مصادر خارجية معروفة (مثل WeWorkRemotely وRemotive وHimalayas وGoogle News وCNBC وTechCrunch وBBC وLes Echos وLe Monde وغيرها).</li>
+          <li>يعرض التطبيق <strong>العنوان وملخصاً مقتضباً مع ذكر المصدر الأصلي بوضوح</strong> فقط، ولا يدّعي ملكية المقالات أو إعلانات الوظائف ولا يعالج طلبات التوظيف داخل التطبيق.</li>
+          <li>عند النقر على <strong>«اقرأ المزيد»</strong> أو <strong>«التقديم / العرض»</strong>، يُفتح الموقع الخارجي الأصلي في متصفح جهازك، وتخضع بياناتك وتصفحك هناك لسياسة الخصوصية وشروط الاستخدام الخاصة بذلك الموقع.</li>
+          <li>يمكن لأي ناشر أو صاحب حقوق طلب إزالة مصدر أو محتوى معيّن عبر <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>.</li>
+        </ul>
+
+        <h2>4. الإعلانات وسياسة VPN وDNS الخاص</h2>
+        <ul>
+          <li>يعرض التطبيق إعلانات عبر <strong>Google AdMob</strong> (بما فيها إعلانات البانر والإعلانات بمكافأة لفتح بعض الميزات مؤقتاً). قد تجمع Google معرّفات الإعلان وبيانات الجهاز/التفاعل وفق سياسة خصوصيتها وإعدادات جهازك. وقد عطّل التطبيق ميزات التتبع وموضوعات الإعلانات (topics وattribution وprotected-audience) للشركاء الإعلانيين ضمن إعدادات أندرويد.</li>
+          <li><strong>للمستخدم العادي (غير المشترك في VIP):</strong> لحماية النظام الإعلاني من الزيارات غير الصالحة، <strong>لا يعرض التطبيق إعلانات عند تفعيل VPN</strong>، كما تُقيَّد مؤقتاً الميزات المدعومة بالإعلانات عند استخدام <strong>VPN أو DNS خاص</strong> إلى حين تعطيلهما أو الترقية إلى باقة <strong>VIP</strong>.</li>
+        </ul>
+
+        <h2>5. الاشتراكات المدفوعة وباقات VIP</h2>
+        <ul>
+          <li>يوفّر التطبيق شراء <strong>باقات VIP</strong> (لإزالة الإعلانات وفتح المزايا المدفوعة دون إعلانات المكافأة أو قيود VPN المرتبطة بالإعلانات) عبر <strong>Google Play Billing</strong> و<strong>RevenueCat</strong>:
+            <ul>
+              <li><strong>باقة شهرية:</strong> تتجدد تلقائياً عبر Google Play ما لم يتم إلغاؤها.</li>
+              <li><strong>باقة سنوية:</strong> تتجدد تلقائياً عبر Google Play ما لم يتم إلغاؤها.</li>
+            </ul>
+          </li>
+          <li>تتم جميع عمليات الدفع وإدارة الاشتراكات عبر <strong>Google Play</strong> مباشرةً؛ ولا يجمع التطبيق أو يخزّن بيانات بطاقتك المصرفية.</li>
+        </ul>
+
+        <h2>6. الأذونات التي يستخدمها التطبيق</h2>
+        <ul>
+          <li><strong>الإنترنت وحالة الشبكة:</strong> للاتصال بـ Supabase، والمزامنة، وجلب خلاصات RSS، والذكاء الاصطناعي، وعرض الإعلانات.</li>
+          <li><strong>الميكروفون:</strong> يُستخدم <strong>فقط</strong> عند تفعيل ميزة التعرّف الصوتي للتدريب على النطق في البطاقات التعليمية. لا يتم تسجيل الصوت في الخلفية ولا نحتفظ بتسجيلات صوتية.</li>
+          <li><strong>الإشعارات:</strong> لإرسال تنبيهات التطبيق بعد موافقتك.</li>
+          <li><strong>الاهتزاز والخدمات الأمامية:</strong> لدعم القراءة الصوتية ومهام المزامنة النشطة.</li>
+          <li><strong>لا يطلب التطبيق</strong> إذن الكاميرا أو الموقع الجغرافي أو الوصول الشامل لصورك وملفاتك.</li>
+        </ul>
+
+        <h2>7. الخدمات الخارجية ومكتبات النظام المدمجة</h2>
+        <ul>
+          <li><strong>الخدمات النشطة الأساسية:</strong> Supabase (المصادقة، قاعدة البيانات، المزامنة)، Google AdMob (الإعلانات)، Google Play Billing / RevenueCat (الاشتراكات)، Google ML Kit (المعالجة المحلية للغة والنص)، ومزوّدو الذكاء الاصطناعي الذين يختارهم المستخدم.</li>
+          <li><strong>مكتبات Google Firebase المدمجة:</strong> بينما يُعد <strong>Supabase</strong> النظام النشط للمصادقة وتخزين البيانات والمزامنة، يتضمن التطبيق أيضاً مكتبات تقنية مدمجة من <strong>Google Firebase</strong> (مثل تهيئة Firebase App Check / reCAPTCHA للتحقق من سلامة التطبيق، والإشعارات Cloud Messaging، وغيرها من مكتبات المنصة)، والتي قد تعالج معرّفات تقنية أو تشخيصية للجهاز وفق سياسة خصوصية Google.</li>
+          <li><strong>لا نبيع بياناتك الشخصية</strong> ولا نشاركها مع وسطاء بيانات أو أطراف تسويقية.</li>
+        </ul>
+
+        <h2>8. أمن البيانات والتشفير</h2>
+        <ul>
+          <li>جميع الاتصالات الشبكية تتم عبر بروتوكول مشفّر <strong>HTTPS</strong> (مع تعطيل الاتصال غير المشفّر).</li>
+          <li>يُعطّل النسخ الاحتياطي التلقائي للنظام للتطبيق لحماية البيانات المحلية، وتُستثنى ملفات مفاتيح API وإعدادات المستخدم من النسخ الاحتياطي السحابي والنقل بين الأجهزة.</li>
+          <li>تُحفظ مفاتيح API الخاصة بالمستخدم مشفّرةً محلياً عبر <strong>Android KeyStore (AES-256-GCM)</strong>.</li>
+        </ul>
+
+        <h2>9. الاحتفاظ بالبيانات، استرجاع كلمة المرور، وحذف الحساب</h2>
+        <ul>
+          <li><strong>مدة الاحتفاظ:</strong> نحتفظ ببيانات حسابك (users وuser_devices) في <strong>Supabase</strong> طالما كان حسابك نشطاً.</li>
+          <li><strong>حذف الحساب والبيانات:</strong> يمكنك <strong>استرجاع كلمة المرور</strong> أو <strong>حذف حسابك وبياناتك نهائياً</strong> في أي وقت عبر صفحتنا المخصّصة على GitHub:<br />
+            <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=ar">https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=ar</a><br />
+            أو من داخل التطبيق (من إعدادات الملف الشخصي).</li>
+          <li><strong>ماذا يحدث بعد الحذف:</strong> تُحذف بيانات حسابك المرتبطة في Supabase عند تأكيد الحذف، وتُزال البيانات المحلية عند مسح تخزين التطبيق أو إلغاء تثبيته. أما سجلات الفوترة والدفع/الاشتراكات فتظل خاضعة لالتزامات الاحتفاظ القانونية لدى <strong>Google Play</strong> و<strong>RevenueCat</strong>.</li>
+        </ul>
+
+        <h2>10. خصوصية الأطفال والتعديلات</h2>
+        <ul>
+          <li>هذا التطبيق غير موجّه للأطفال دون سن <strong>13 عاماً</strong>، ولا نجمع بياناتهم الشخصية عن قصد.</li>
+          <li>قد نقوم بتحديث سياسة الخصوصية من وقت لآخر، ويُعد تاريخ «آخر تحديث» في الأعلى مرجعاً لآخر نسخة سارية.</li>
+        </ul>
+
+        <h2>11. التواصل معنا</h2>
+        <p>لأي استفسار أو طلب يتعلق بالخصوصية أو حذف البيانات أو حقوق الملكية الفكرية:<br />
+        <strong>البريد الإلكتروني:</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a></p>
+      </section>
+
+      <!-- FRENCH -->
+      <section id="sec-fr" class="lang-section" lang="fr" dir="ltr">
+        <h1>Politique de confidentialité — Vitalingo Biz 360</h1>
+        <p class="meta">
+          <strong>Dernière mise à jour :</strong> 23 décembre 2026<br />
+          <strong>E-mail de contact :</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>
+        </p>
+        <p>La présente politique explique comment <strong>Vitalingo Biz 360</strong> collecte, utilise, stocke, protège et conserve vos informations lorsque vous utilisez l'application.</p>
+
+        <h2>1. Données collectées</h2>
+        <ul>
+          <li><strong>Compte et authentification :</strong> lors de l'inscription ou de la connexion par e-mail/mot de passe ou via <strong>Google Sign-In</strong>, nous traitons votre nom d'utilisateur, votre adresse e-mail et votre identifiant utilisateur via <strong>Supabase</strong> (notre backend actif principal pour l'authentification, les données et la synchronisation).</li>
+          <li><strong>Points d'expérience, rang et classement :</strong> nous <strong>ne stockons pas votre progression d'apprentissage détaillée</strong> ; seuls vos <strong>points d'expérience (XP) et votre rang</strong> sont enregistrés sur <strong>Supabase</strong>. Votre nom d'utilisateur, vos XP et votre rang apparaissent dans le classement visible par les autres utilisateurs.</li>
+          <li><strong>Appareils liés au compte :</strong> pour protéger les comptes, nous enregistrons les appareils actifs dans <strong>Supabase</strong> (<strong>3 appareils maximum par compte</strong>), incluant l'identifiant d'appareil, le modèle du téléphone et la date de dernière activité.</li>
+          <li><strong>Stockage local :</strong> les préférences, signets, dossiers de <strong>cartes mémoire (Flashcards)</strong> et actualités/offres enregistrées en favoris sont conservés localement sur votre appareil.</li>
+        </ul>
+
+        <h2>2. Contenu éducatif, livres et intelligence artificielle</h2>
+        <ul>
+          <li><strong>Thématique du contenu :</strong> les publications, questions, livres et cartes mémoire proposés portent sur l'<strong>apprentissage des langues et l'économie</strong>.</li>
+          <li><strong>Contenu généré par IA :</strong> une partie du contenu éducatif de l'application est générée, traduite ou préparée à l'aide de l'<strong>intelligence artificielle</strong>.</li>
+          <li><strong>Livres et droits d'auteur :</strong> les livres disponibles dans la bibliothèque sont des <strong>ouvrages autorisés pour un usage commercial et éducatif</strong>. Pour toute demande liée à la propriété intellectuelle ou au retrait d'un contenu, contactez <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>.</li>
+          <li><strong>Fonctions IA interactives et clés API personnelles :</strong> lorsque vous demandez une traduction, une explication ou utilisez l'<strong>icône Caméra IA dans le lecteur PDF</strong> (qui capture uniquement la zone visible du PDF dans l'application, sans capture système d'autres apps), le texte ou l'image est envoyé directement depuis votre appareil via <strong>HTTPS</strong> au fournisseur d'IA que vous avez choisi (Google Gemini, OpenAI, Groq, Anthropic ou fournisseur personnalisé). Vos clés API personnelles sont chiffrées et stockées <strong>localement sur votre appareil uniquement</strong> via <strong>Android KeyStore (AES-256-GCM)</strong>, et ne sont jamais envoyées vers <strong>Supabase</strong> ni nos serveurs. L'application s'appuie également sur <strong>Google ML Kit</strong> (détection de langue, traduction locale, OCR) et le moteur de synthèse vocale (<strong>TTS</strong>) de votre appareil.</li>
+        </ul>
+
+        <h2>3. Actualités et offres d'emploi (flux RSS et liens externes)</h2>
+        <ul>
+          <li>L'application inclut des <strong>actualités économiques, technologiques et internationales</strong> ainsi que des <strong>offres d'emploi à distance</strong>, récupérées à partir de <strong>flux RSS publics</strong> via <strong>HTTPS</strong> (ex. WeWorkRemotely, Remotive, Himalayas, Google News, CNBC, TechCrunch, BBC, Les Echos, Le Monde, etc.).</li>
+          <li>L'application affiche uniquement le <strong>titre, un court extrait et la source originale clairement attribuée</strong>. Elle ne revendique aucun droit de propriété sur ces articles ou offres et ne traite aucune candidature en interne.</li>
+          <li>En cliquant sur <strong>« Lire plus »</strong> ou <strong>« Postuler / Voir »</strong>, vous êtes redirigé vers le site tiers original dans votre navigateur ; votre navigation y est soumise à la politique de confidentialité et aux conditions de ce site tiers.</li>
+          <li>Tout éditeur ou titulaire de droits peut demander le retrait d'un flux ou d'un élément via <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>.</li>
+        </ul>
+
+        <h2>4. Publicité et politique VPN / DNS privé</h2>
+        <ul>
+          <li>L'application affiche des publicités via <strong>Google AdMob</strong> (bannières et annonces récompensées). Google peut collecter des identifiants publicitaires et données de l'appareil selon sa politique de confidentialité et vos paramètres. L'application désactive le partage lié aux thèmes et à l'attribution (topics, attribution, protected-audience) pour les partenaires publicitaires dans sa configuration Android.</li>
+          <li><strong>Pour les utilisateurs standards (non-VIP) :</strong> afin de prévenir le trafic invalide, l'application <strong>n'affiche pas de publicités lorsqu'un VPN est actif</strong>, et restreint temporairement les fonctionnalités financées par la publicité en cas d'utilisation d'un <strong>VPN ou d'un DNS privé</strong> jusqu'à leur désactivation ou le passage à <strong>VIP</strong>.</li>
+        </ul>
+
+        <h2>5. Abonnements VIP</h2>
+        <ul>
+          <li>L'application propose des <strong>abonnements VIP</strong> (suppression des publicités et accès aux fonctionnalités sans annonces récompensées ni restrictions VPN liées aux pubs) via <strong>Google Play Billing</strong> et <strong>RevenueCat</strong> :
+            <ul>
+              <li><strong>Offre mensuelle</strong> — renouvellement automatique sauf annulation sur Google Play.</li>
+              <li><strong>Offre annuelle</strong> — renouvellement automatique sauf annulation sur Google Play.</li>
+            </ul>
+          </li>
+          <li>Les paiements sont traités exclusivement par <strong>Google Play</strong> ; nous ne stockons aucune donnée bancaire.</li>
+        </ul>
+
+        <h2>6. Permissions utilisées</h2>
+        <ul>
+          <li><strong>Internet et état du réseau :</strong> connexion à Supabase, synchronisation, flux RSS, IA et publicités.</li>
+          <li><strong>Microphone :</strong> utilisé <strong>uniquement</strong> lorsque vous activez la reconnaissance vocale pour la pratique orale dans les cartes mémoire. Aucun enregistrement en arrière-plan n'est effectué.</li>
+          <li><strong>Notifications :</strong> réception des notifications après votre consentement.</li>
+          <li><strong>Vibration et services de premier plan :</strong> lecture vocale et tâches de synchronisation actives.</li>
+          <li><strong>Non demandées :</strong> aucune permission caméra, localisation ou accès global aux photos/vidéos.</li>
+        </ul>
+
+        <h2>7. Services tiers et bibliothèques intégrées</h2>
+        <ul>
+          <li><strong>Services actifs principaux :</strong> Supabase (authentification, base de données, synchronisation), Google AdMob (publicités), Google Play Billing / RevenueCat (abonnements), Google ML Kit (traitement local langue/texte), et les fournisseurs d'IA configurés par l'utilisateur.</li>
+          <li><strong>Bibliothèques Google Firebase intégrées :</strong> bien que <strong>Supabase</strong> soit le système actif pour l'authentification, le stockage et la synchronisation, l'application embarque également des bibliothèques techniques <strong>Google Firebase</strong> (notamment pour la vérification d'intégrité Firebase App Check / reCAPTCHA, les notifications Cloud Messaging et d'autres composants de plateforme), susceptibles de traiter des identifiants techniques ou de diagnostic selon la politique de confidentialité de Google.</li>
+          <li>Nous <strong>ne vendons ni ne louons</strong> vos données personnelles à des courtiers ou tiers commerciaux.</li>
+        </ul>
+
+        <h2>8. Sécurité et chiffrement</h2>
+        <ul>
+          <li>Toutes les communications réseau utilisent <strong>HTTPS</strong> (trafic non chiffré désactivé).</li>
+          <li>La sauvegarde automatique Android est désactivée, et les fichiers de clés API et paramètres utilisateur sont exclus des sauvegardes cloud et transferts entre appareils.</li>
+          <li>Les clés API personnelles sont chiffrées localement via <strong>Android KeyStore (AES-256-GCM)</strong>.</li>
+        </ul>
+
+        <h2>9. Conservation des données, récupération du mot de passe et suppression du compte</h2>
+        <ul>
+          <li><strong>Conservation :</strong> nous conservons les données de votre compte (users et user_devices) dans <strong>Supabase</strong> tant que votre compte est actif.</li>
+          <li><strong>Suppression et récupération :</strong> vous pouvez <strong>récupérer votre mot de passe</strong> ou <strong>supprimer définitivement votre compte et vos données</strong> via notre page GitHub dédiée :<br />
+            <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=fr">https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=fr</a><br />
+            ou directement depuis les paramètres du profil dans l'application.</li>
+          <li><strong>Après suppression :</strong> les données de votre compte dans Supabase sont supprimées dès confirmation ; les données locales sont effacées en vidant le stockage ou en désinstallant l'application. Les historiques de paiement/abonnements demeurent régis par les obligations légales de conservation de <strong>Google Play</strong> et <strong>RevenueCat</strong>.</li>
+        </ul>
+
+        <h2>10. Enfants et mises à jour</h2>
+        <ul>
+          <li>L'application n'est pas destinée aux enfants de moins de <strong>13 ans</strong>.</li>
+          <li>Cette politique peut être mise à jour ; la date « Dernière mise à jour » en haut de page indique la version en vigueur.</li>
+        </ul>
+
+        <h2>11. Contact</h2>
+        <p>Pour toute question relative à la confidentialité, à la suppression de compte ou aux droits d'auteur :<br />
+        <strong>E-mail :</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a></p>
+      </section>
+
+      <!-- ENGLISH -->
+      <section id="sec-en" class="lang-section" lang="en" dir="ltr">
+        <h1>Privacy Policy — Vitalingo Biz 360</h1>
+        <p class="meta">
+          <strong>Last updated:</strong> December 23, 2026<br />
+          <strong>Contact Email:</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>
+        </p>
+        <p>This Privacy Policy explains how <strong>Vitalingo Biz 360</strong> collects, uses, stores, protects, and retains your information when you use the app.</p>
+
+        <h2>1. Data We Collect</h2>
+        <ul>
+          <li><strong>Account &amp; Authentication:</strong> when you sign up or sign in using email/password or <strong>Google Sign-In</strong>, we process your username, email address, and user ID via <strong>Supabase</strong> (our active primary backend for authentication, data, and sync).</li>
+          <li><strong>Experience Points, Rank &amp; Leaderboard:</strong> we <strong>do not store detailed learning progress</strong>; we only record your <strong>experience points (XP) and rank</strong> in <strong>Supabase</strong>. Your username, XP, and rank are displayed on the in-app Leaderboard to other users.</li>
+          <li><strong>Devices Linked to Your Account:</strong> for account security, we register active devices in <strong>Supabase</strong> (<strong>up to 3 devices per account</strong>), storing the device ID, phone model, and last active timestamp.</li>
+          <li><strong>Local Storage:</strong> preferences, bookmarks, <strong>Flashcards</strong> folders/words, and saved news or job favorites are stored locally on your device.</li>
+        </ul>
+
+        <h2>2. Educational Content, Books &amp; Artificial Intelligence</h2>
+        <ul>
+          <li><strong>Content Scope:</strong> posts, quiz questions, educational books, and flashcards in the app focus on <strong>language learning and economics</strong>.</li>
+          <li><strong>AI-Generated Content:</strong> part of the educational content available in the app is generated, translated, or prepared using <strong>artificial intelligence</strong>.</li>
+          <li><strong>Books &amp; Copyright:</strong> books available in the app library are <strong>permitted for commercial and educational use</strong>. If you are a rights holder and have a concern regarding any content, please contact <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a> for prompt review and removal where appropriate.</li>
+          <li><strong>Interactive AI Features &amp; User API Keys:</strong> when you request a translation, explanation, or tap the <strong>AI Camera icon in the PDF reader</strong> (which captures only the visible portion of the PDF page inside the app, not other apps or system screens), the selected text or image is sent directly from your device over <strong>HTTPS</strong> to the AI provider you selected (such as Google Gemini, OpenAI, Groq, Anthropic, or a custom provider). Your personal API keys are encrypted and stored <strong>locally on your device only</strong> via <strong>Android KeyStore (AES-256-GCM)</strong>, and are never sent to <strong>Supabase</strong> or our servers. The app also uses <strong>Google ML Kit</strong> (language identification, offline translation, OCR) and your device's Text-to-Speech (<strong>TTS</strong>) engine.</li>
+        </ul>
+
+        <h2>3. News &amp; Job Offers (RSS Feeds &amp; External Links)</h2>
+        <ul>
+          <li>The app features <strong>General News</strong> (business, economy, technology, world news) and <strong>Remote Job Offers</strong> fetched from <strong>publicly available RSS feeds</strong> over <strong>HTTPS</strong> (including sources such as WeWorkRemotely, Remotive, Himalayas, Google News, CNBC, TechCrunch, BBC, Les Echos, Le Monde, and others).</li>
+          <li>The app displays only the <strong>headline, a short excerpt, and clear attribution to the original source</strong>. We do not claim ownership of third-party articles or job postings, and we do not collect or process job applications inside the app.</li>
+          <li>Tapping <strong>"Read more"</strong> or <strong>"Apply / View"</strong> opens the original external website in your device browser. Your activity on those third-party websites is governed by their own privacy policies and terms.</li>
+          <li>Publishers or rights holders may request removal of any feed or item by contacting <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>.</li>
+        </ul>
+
+        <h2>4. Advertising &amp; VPN / Private DNS Policy</h2>
+        <ul>
+          <li>The app displays ads via <strong>Google AdMob</strong> (banners and rewarded ads). Google may collect device and advertising identifiers under its own privacy policy and your device settings. Ad-partner topics, attribution, and protected-audience sharing are disabled in the app's Android configuration.</li>
+          <li><strong>For standard (non-VIP) users:</strong> to protect against invalid traffic, the app <strong>does not display ads when a VPN is active</strong>, and temporarily restricts ad-supported features when using a <strong>VPN or Private DNS</strong> until disabled or upgraded to <strong>VIP</strong>.</li>
+        </ul>
+
+        <h2>5. VIP Subscriptions</h2>
+        <ul>
+          <li>The app offers <strong>VIP subscription plans</strong> (removing ads and unlocking features without rewarded ads or ad-related VPN restrictions) through <strong>Google Play Billing</strong> and <strong>RevenueCat</strong>:
+            <ul>
+              <li><strong>Monthly Plan:</strong> auto-renewing unless canceled via Google Play.</li>
+              <li><strong>Annual Plan:</strong> auto-renewing unless canceled via Google Play.</li>
+            </ul>
+          </li>
+          <li>All payments and subscriptions are processed by <strong>Google Play</strong>. We do not collect or store payment card details.</li>
+        </ul>
+
+        <h2>6. Permissions Used</h2>
+        <ul>
+          <li><strong>Internet &amp; Network State:</strong> Supabase connectivity, syncing, RSS feeds, AI requests, and ads.</li>
+          <li><strong>Microphone:</strong> used <strong>only</strong> when you actively use speech recognition for pronunciation practice in Flashcards. No background audio recording is performed.</li>
+          <li><strong>Notifications:</strong> used to deliver app notifications after your permission.</li>
+          <li><strong>Vibration &amp; Foreground Services:</strong> supports active TTS playback and sync tasks.</li>
+          <li><strong>Not requested:</strong> the app does not request camera, location, or broad photo/video storage permissions.</li>
+        </ul>
+
+        <h2>7. Third-Party Services &amp; Embedded Libraries</h2>
+        <ul>
+          <li><strong>Primary Active Services:</strong> Supabase (authentication, database, sync), Google AdMob (advertising), Google Play Billing / RevenueCat (subscriptions), Google ML Kit (on-device language/text tools), and user-configured AI providers.</li>
+          <li><strong>Embedded Google Firebase Libraries:</strong> although <strong>Supabase</strong> is the active system for authentication, storage, and sync, the app also bundles technical <strong>Google Firebase</strong> libraries (such as Firebase App Check / reCAPTCHA for app integrity, Cloud Messaging, and related platform libraries), which may process technical or diagnostic device identifiers under Google's privacy policy.</li>
+          <li>We <strong>do not sell</strong> personal data to data brokers or commercial third parties.</li>
+        </ul>
+
+        <h2>8. Security &amp; Encryption</h2>
+        <ul>
+          <li>All network traffic is enforced over encrypted <strong>HTTPS</strong> (cleartext traffic disabled).</li>
+          <li>Android automatic cloud backup is disabled, and API key/user settings files are excluded from cloud backups and device-to-device transfers.</li>
+          <li>User-supplied API keys are encrypted locally via <strong>Android KeyStore (AES-256-GCM)</strong>.</li>
+        </ul>
+
+        <h2>9. Data Retention, Password Recovery &amp; Account Deletion</h2>
+        <ul>
+          <li><strong>Retention:</strong> we retain your account data (users and user_devices) in <strong>Supabase</strong> while your account remains active.</li>
+          <li><strong>Recovery &amp; Deletion:</strong> you can <strong>recover your password</strong> or <strong>permanently delete your account and data</strong> at any time through our dedicated GitHub page:<br />
+            <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=en">https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=en</a><br />
+            or directly from your in-app profile settings.</li>
+          <li><strong>After Deletion:</strong> associated account data in Supabase is deleted upon confirmation; local data is removed by clearing app storage or uninstalling the app. Billing and subscription records remain subject to <strong>Google Play</strong> and <strong>RevenueCat</strong> legal retention requirements.</li>
+        </ul>
+
+        <h2>10. Children's Privacy &amp; Updates</h2>
+        <ul>
+          <li>This app is not directed to children under <strong>13 years of age</strong>, and we do not knowingly collect their personal data.</li>
+          <li>We may update this policy as features evolve; the "Last updated" date at the top indicates the latest effective version.</li>
+        </ul>
+
+        <h2>11. Contact Us</h2>
+        <p>For privacy inquiries, account deletion, or copyright requests:<br />
+        <strong>Email:</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer>&copy; 2026 Vitalingo Biz 360</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var supported = ["ar", "fr", "en"];
+      if (!supported.includes(lang)) lang = "ar";
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.querySelectorAll(".lang-section").forEach(function (el) {
+        el.classList.toggle("active", el.id === "sec-" + lang);
+      });
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+    }
+    var params = new URLSearchParams(window.location.search);
+    var urlLang = (params.get("lang") || "").toLowerCase();
+    if (["ar", "fr", "en"].includes(urlLang)) {
+      setLang(urlLang);
+    }
+  </script>
+</body>
+</html>
