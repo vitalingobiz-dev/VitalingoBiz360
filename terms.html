@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use — Vitalingo Biz 360</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --border: #334155;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --primary: #2563eb;
+        --border: #e2e8f0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      direction: ltr;
+    }
+    .lang-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.6rem; }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); word-break: break-word; }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Vitalingo Biz 360</div>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="ar" onclick="setLang('ar')">العربية</button>
+        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">Français</button>
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <!-- ARABIC -->
+      <section id="sec-ar" class="lang-section active" lang="ar" dir="rtl">
+        <h1>شروط الاستخدام لتطبيق Vitalingo Biz 360</h1>
+        <p class="meta">
+          <strong>تاريخ آخر تحديث:</strong> 23 ديسمبر 2026<br />
+          <strong>البريد الإلكتروني للتواصل:</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>
+        </p>
+        <p>تشكّل شروط الاستخدام هذه اتفاقية ملزمة قانونياً بينك وبين تطبيق <strong>Vitalingo Biz 360</strong>. بتنزيلك التطبيق أو تصفحه أو إنشاء حساب فيه، فإنك تقرّ بقراءتك وموافقتك على هذه الشروط وعلى <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/privacy.html?lang=ar">سياسة الخصوصية</a> الخاصة به.</p>
+
+        <h2>1. الأهلية ونطاق الترخيص الممنوح لك</h2>
+        <ul>
+          <li>يجب ألا يقل عمرك عن <strong>13 عاماً</strong> (أو السن القانوني الأدنى المعتمد في بلدك للموافقة الرقمية) لاستخدام التطبيق.</li>
+          <li>يُمنح لك ترخيص <strong>شخصي، محدود، غير حصري، غير قابل للتحويل، وقابل للإلغاء</strong> لاستخدام التطبيق لأغراضك التعليمية والشخصية فقط، ولا يترتب على استخدامك امتلاك أي حقوق في البرمجيات أو المحتوى أو العلامة.</li>
+          <li>إذا كنت لا توافق على أي بند من هذه الشروط، يتعيّن عليك التوقف عن استخدام التطبيق وإلغاء تثبيته فوراً.</li>
+        </ul>
+
+        <h2>2. الحساب، حدّ الأجهزة، وقواعد السلوك</h2>
+        <ul>
+          <li>تتم المصادقة وإدارة الحساب عبر <strong>Supabase</strong> (عبر البريد الإلكتروني وكلمة المرور أو Google Sign-In)، وتتحمل وحدك مسؤولية الحفاظ على سرية بيانات الدخول وكل ما يصدر عن حسابك.</li>
+          <li><strong>حدّ الأجهزة:</strong> يقتصر الحساب الواحد على <strong>3 أجهزة نشطة كحد أقصى</strong>. يُمنع مشاركة الحساب، أو تأجيره، أو بيعه، أو استخدامه جماعياً لتجاوز قيود الأجهزة أو اشتراكات VIP.</li>
+          <li><strong>لوحة الترتيب:</strong> يوافق المستخدم على عرض اسمه المستعار، ونقاط خبرته (<strong>XP</strong>)، ورتبته علناً داخل لوحة الترتيب للمستخدمين الآخرين.</li>
+          <li>يُحظر انتحال الشخصيات أو الأسماء المحجوزة، أو التسجيل الآلي المتكرر، أو التلاعب بنقاط الخبرة (XP).</li>
+        </ul>
+
+        <h2>3. حدود الاستخدام العادل والأنشطة المحظورة</h2>
+        <p>لضمان استقرار الخدمة وحماية حقوق التطبيق ومستخدميه، يُحظر بصورة قاطعة القيام بأي مما يلي:</p>
+        <ul>
+          <li>نسخ التطبيق، أو تعديله، أو تفكيكه، أو إجراء هندسة عكسية له، أو محاولة استخراج الشيفرة المصدرية أو مفاتيحه.</li>
+          <li>استخدام برامج آلية أو زواحف (Bots / Scrapers) لسحب أو أرشفة الأسئلة أو المنشورات أو الكتب أو قواعد البيانات بشكل جماعي.</li>
+          <li>مهاجمة البنية التحتية للتطبيق، أو تعطيل آليات الحماية والتحقق من سلامة التطبيق، أو محاولة التحايل على قيود الوصول والإعلانات واشتراكات VIP.</li>
+          <li>إرسال محتوى غير قانوني، أو مسيء، أو يحرّض على العنف أو الكراهية، أو ينتهك حقوق الغير عبر أدوات الدردشة والتحليل بالذكاء الاصطناعي.</li>
+        </ul>
+
+        <h2>4. المحتوى التعليمي والذكاء الاصطناعي وإخلاء المسؤولية المهنية</h2>
+        <ul>
+          <li>يشمل التطبيق <strong>منشورات وأسئلة وكتباً تعليمية وبطاقات تعليمية</strong> في نطاق <strong>تعليم اللغات والاقتصاد</strong>، وهو مخصّص <strong>للدعم التعليمي والمعرفي فقط</strong>.</li>
+          <li>قد يتم إعداد أو توليد أو ترجمة جزء من المحتوى التعليمي داخل التطبيق باستخدام <strong>الذكاء الاصطناعي</strong>، كما توفّر ميزات الدردشة والترجمة و<strong>أيقونة الكاميرا AI في قارئ الكتب/PDF</strong> تحليلات آلية فورية.</li>
+          <li><strong>حدود الدقة:</strong> تقرّ بأن مخرجات الذكاء الاصطناعي قد تحتوي أحياناً على أخطاء أو اجتهادات غير دقيقة، أو تفقد دقة القراءة إذا كان النص أو الصورة غير واضحة أو مقتطعة.</li>
+          <li><strong>ليست استشارة رسمية:</strong> لا يشكّل أي محتوى أو شرح داخل التطبيق استشارة قانونية أو ضريبية أو مالية أو محاسبية رسمية، ولا نتحمل أي مسؤولية عن قرارات مهنية أو مالية أو دراسية تُتخذ استناداً إليه دون مراجعة المصادر الرسمية أو مستشار مختص.</li>
+        </ul>
+
+        <h2>5. الميزات التفاعلية ومفاتيح API الخاصة بالمستخدم (BYOK)</h2>
+        <ul>
+          <li>عند استخدام ميزات الذكاء الاصطناعي أو الترجمة بمفتاح API شخصي خاص بك (مثل Google Gemini أو OpenAI أو Groq أو Anthropic أو مزوّد مخصّص):
+            <ul>
+              <li>تتحمل وحدك كامل المسؤولية القانونية والمالية عن استهلاكك، وحدود الحصص (Quota)، وأي رسوم يفرضها مزوّد الخدمة الخارجي، وعن التزامك بشروط ذلك المزوّد.</li>
+              <li>لا يضمن التطبيق استمرارية أو سرعة أو مجانية أي مزوّد ذكاء اصطناعي خارجي.</li>
+              <li>تُشفَّر مفاتيحك وتُحفظ محلياً على جهازك فقط، ولا يتحمل التطبيق مسؤولية أي اختراق ناتج عن جهاز مخترق (Rooted) أو إفصاحك عن المفتاح لطرف ثالث.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2>6. الكتب، الأخبار، وعروض الشغل (حدود محتوى الطرف الثالث)</h2>
+        <ul>
+          <li><strong>الكتب والمكتبة:</strong> الكتب المتاحة في التطبيق مسموح بها للاستخدام التجاري والتعليمي وفق إفادة إدارة التطبيق؛ ويقتصر ترخيصك على مطالعتها داخل التطبيق دون إعادة توزيعها تجارياً خارج إطار التراخيص المسموح بها. لأي اعتراض متعلق بالملكية الفكرية، راسلنا على <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>.</li>
+          <li><strong>الأخبار وعروض الشغل (RSS):</strong> تُجلب الأخبار وعروض العمل عن بُعد من خلاصات RSS عامة مع نسبتها بوضوح لمصادرها الأصلية. التطبيق مجرد عارض تقني ولا يُعد وكالة أنباء أو جهة توظيف أو وسيط عمل، ولا يضمن صحة العروض أو استمراريتها ولا يتحمل مسؤولية أي تعامل يتم بعد انتقالك إلى الموقع الخارجي.</li>
+        </ul>
+
+        <h2>7. الإعلانات وسياسة VPN وDNS الخاص</h2>
+        <ul>
+          <li>تُموَّل الميزات المجانية عبر إعلانات <strong>Google AdMob</strong> (البانرات والإعلانات بمكافأة).</li>
+          <li>يُمنع النقر الاحتيالي على الإعلانات أو استخدام أدوات للتلاعب بمكافآت الإعلانات.</li>
+          <li><strong>حدود الاستخدام عند تفعيل VPN أو DNS خاص:</strong> لحماية الامتثال الإعلاني ومنع الزيارات غير الصالحة للمستخدمين العاديين (غير المشتركين في VIP)، <strong>لا يعرض التطبيق إعلانات عند تفعيل VPN</strong>، ويحتفظ بالحق في تقييد الميزات المدعومة بالإعلانات مؤقتاً طالما كان الـ VPN أو الـ Private DNS نشطاً، حتى تعطيلهما أو الترقية إلى باقة <strong>VIP</strong>.</li>
+        </ul>
+
+        <h2>8. باقات VIP والاشتراكات والدفع والاسترداد</h2>
+        <ul>
+          <li>تمنحك باقات <strong>VIP</strong> إزالة الإعلانات والوصول المباشر للميزات المدفوعة داخل التطبيق دون الحاجة لإعلانات المكافأة أو قيود VPN الخاصة بالإعلانات (ولا تشمل توفير رصيد مدفوع لمزوّدي الذكاء الاصطناعي الخارجيين الذين يتطلبون مفتاحك الشخصي).</li>
+          <li><strong>الباقات المتاحة:</strong> باقة <strong>شهرية</strong> أو <strong>سنوية</strong> تتجدد تلقائياً عبر <strong>Google Play</strong> ما لم تقم بإلغاء التجديد من إعدادات اشتراكاتك في Google Play قبل 24 ساعة على الأقل من موعد التجديد التالي.</li>
+          <li>تتم جميع عمليات الفوترة والضرائب والإلغاء عبر <strong>Google Play</strong> مباشرةً (بإدارة تقنية من RevenueCat). وتخضع طلبات الاسترداد حصراً لسياسة <strong>Google Play</strong> ولا يستحق المستخدم استرداداً عن فترات اشتراك سابقة أو حسابات مُغلقة بسبب مخالفة هذه الشروط.</li>
+        </ul>
+
+        <h2>9. تعليق الحساب، الإنهاء، وتعديل الخدمة</h2>
+        <ul>
+          <li>يحق لإدارة التطبيق، وفق تقديرها المعقول، تعديل أو تعليق أو إيقاف أي ميزة (مجانية أو إضافية) أو تحديث حدود الاستخدام، أو تعليق/حذف أي حساب يثبت انتهاكه لهذه الشروط أو إضراره بأمن الخدمة.</li>
+          <li>يمكنك في أي وقت <strong>استرجاع كلمة المرور</strong> أو <strong>حذف حسابك نهائياً</strong> من داخل التطبيق أو عبر صفحة GitHub المخصّصة:<br />
+            <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=ar">https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=ar</a>
+          </li>
+        </ul>
+
+        <h2>10. إخلاء الضمان وحدود المسؤولية والتعويض</h2>
+        <ul>
+          <li>يُقدَّم التطبيق «<strong>كما هو</strong>» و«<strong>حسب التوفر</strong>» دون أي ضمانات صريحة أو ضمنية بالخلو من الأخطاء أو الأعطال أو انقطاع الخدمات الخارجية (مثل Supabase أو Google Play أو AdMob أو خلاصات RSS أو مزوّدي الذكاء الاصطناعي).</li>
+          <li>إلى أقصى حد يسمح به القانون المعمول به، لا يتحمل التطبيق أي مسؤولية عن الأضرار غير المباشرة أو التبعية أو خسارة البيانات أو الفرص أو الأرباح الناتجة عن استخدام التطبيق أو الاعتماد على أي محتوى فيه.</li>
+          <li>توافق على تحمّل المسؤولية عن أي مخالفة ترتكبها لهذه الشروط أو لحقوق الغير أثناء استخدامك للتطبيق.</li>
+        </ul>
+
+        <h2>11. التعديلات والتواصل</h2>
+        <p>يحتفظ التطبيق بالحق في تحديث شروط الاستخدام في أي وقت، ويُعد استمرارك في استخدام التطبيق بعد نشر التحديث موافقة صريحة على النسخة المعدّلة.<br />
+        لأي استفسارات أو إشعارات قانونية أو طلبات حقوق ملكية:<br />
+        <strong>البريد الإلكتروني:</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a></p>
+      </section>
+
+      <!-- FRENCH -->
+      <section id="sec-fr" class="lang-section" lang="fr" dir="ltr">
+        <h1>Conditions d'utilisation — Vitalingo Biz 360</h1>
+        <p class="meta">
+          <strong>Dernière mise à jour :</strong> 23 décembre 2026<br />
+          <strong>E-mail de contact :</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>
+        </p>
+        <p>Les présentes Conditions d'utilisation constituent un accord juridiquement contraignant entre vous et l'application <strong>Vitalingo Biz 360</strong>. En téléchargeant, utilisant l'application ou en créant un compte, vous acceptez ces conditions ainsi que notre <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/privacy.html?lang=fr">Politique de confidentialité</a>.</p>
+
+        <h2>1. Éligibilité et licence d'utilisation</h2>
+        <ul>
+          <li>Vous devez avoir au moins <strong>13 ans</strong> (ou l'âge légal minimum requis dans votre pays) pour utiliser l'application.</li>
+          <li>Nous vous accordons une licence <strong>personnelle, limitée, non exclusive, non transférable et révocable</strong> pour utiliser l'application à des fins éducatives et personnelles uniquement, sans transfert d'aucun droit de propriété intellectuelle.</li>
+          <li>Si vous n'acceptez pas ces conditions, cessez d'utiliser l'application et désinstallez-la immédiatement.</li>
+        </ul>
+
+        <h2>2. Compte, limite d'appareils et règles de conduite</h2>
+        <ul>
+          <li>Les comptes sont gérés via <strong>Supabase</strong> (e-mail/mot de passe ou Google Sign-In). Vous êtes seul responsable de la confidentialité de vos identifiants et de toute activité sur votre compte.</li>
+          <li><strong>Limite d'appareils :</strong> chaque compte est limité à <strong>3 appareils actifs maximum</strong>. Le partage, la location, la revente ou l'utilisation collective d'un compte pour contourner cette limite ou l'abonnement VIP est strictement interdit.</li>
+          <li><strong>Classement public :</strong> vous acceptez que votre nom d'utilisateur, vos points <strong>XP</strong> et votre rang soient affichés publiquement dans le classement de l'application.</li>
+          <li>L'usurpation d'identité, les noms réservés, les inscriptions automatisées et toute manipulation des points XP sont interdits.</li>
+        </ul>
+
+        <h2>3. Usage équitable et comportements interdits</h2>
+        <p>Pour préserver la stabilité du service et les droits de l'application, il est strictement interdit de :</p>
+        <ul>
+          <li>Copier, modifier, décompiler, désassembler ou procéder à une ingénierie inverse de l'application ou de ses clés.</li>
+          <li>Utiliser des robots ou outils d'extraction automatisée (scraping) pour collecter massivement les questions, publications, livres ou bases de données.</li>
+          <li>Perturber les serveurs, neutraliser les contrôles d'intégrité/sécurité ou contourner les limites d'accès, les publicités ou la vérification VIP.</li>
+          <li>Soumettre des contenus illicites, haineux, abusifs ou portant atteinte aux droits de tiers via les outils de chat ou d'analyse IA.</li>
+        </ul>
+
+        <h2>4. Contenu éducatif, IA et avertissement professionnel</h2>
+        <ul>
+          <li>L'application propose des <strong>publications, questions, livres éducatifs et cartes mémoire</strong> axés sur l'<strong>apprentissage des langues et l'économie</strong>, exclusivement à des fins <strong>pédagogiques et informatives</strong>.</li>
+          <li>Une partie du contenu est générée, traduite ou préparée à l'aide de l'<strong>intelligence artificielle</strong>, et le chat, la traduction ainsi que l'<strong>icône Caméra IA du lecteur PDF</strong> fournissent des analyses automatisées à la demande.</li>
+          <li><strong>Limites d'exactitude :</strong> les réponses générées par IA peuvent comporter des erreurs ou omissions, notamment si l'extrait ou la capture est flou ou incomplet.</li>
+          <li><strong>Absence de conseil professionnel :</strong> aucun contenu ou résultat IA ne constitue un conseil juridique, fiscal, financier ou comptable officiel. Vérifiez toujours les décisions importantes auprès de sources officielles ou d'un professionnel qualifié.</li>
+        </ul>
+
+        <h2>5. Fonctions IA interactives et clés API personnelles (BYOK)</h2>
+        <ul>
+          <li>Lorsque vous utilisez les fonctions IA ou de traduction avec votre propre clé API (Google Gemini, OpenAI, Groq, Anthropic ou fournisseur personnalisé) :
+            <ul>
+              <li>Vous assumez l'entière responsabilité juridique et financière de votre consommation, des quotas et des frais facturés par ce fournisseur tiers, ainsi que du respect de ses conditions.</li>
+              <li>L'application ne garantit ni la disponibilité continue ni la gratuité d'aucun fournisseur IA tiers.</li>
+              <li>Vos clés sont chiffrées et stockées localement sur votre appareil uniquement ; l'application décline toute responsabilité en cas de compromission liée à un appareil rooté ou au partage de votre clé.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2>6. Livres, actualités et offres d'emploi (tiers)</h2>
+        <ul>
+          <li><strong>Livres :</strong> les livres disponibles sont déclarés autorisés pour un usage éducatif et commercial au sein de l'application ; vous n'êtes pas autorisé à les redistribuer commercialement en dehors du cadre permis. Toute demande de droits d'auteur peut être adressée à <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>.</li>
+          <li><strong>Actualités et offres d'emploi (RSS) :</strong> les articles et offres à distance proviennent de flux RSS publics avec attribution claire de la source. L'application agit uniquement comme lecteur agrégateur, n'est ni un employeur ni un cabinet de recrutement, ne vérifie pas les annonces et n'assume aucune responsabilité quant aux sites externes.</li>
+        </ul>
+
+        <h2>7. Publicité et politique VPN / DNS privé</h2>
+        <ul>
+          <li>Les fonctionnalités gratuites sont financées par des annonces <strong>Google AdMob</strong> (bannières et annonces récompensées).</li>
+          <li>La fraude aux clics et toute tentative de contournement des publicités récompensées sont interdites.</li>
+          <li><strong>Limites liées au VPN / DNS privé :</strong> pour préserver la conformité publicitaire et prévenir le trafic invalide chez les utilisateurs standards (non-VIP), <strong>aucune publicité n'est affichée lorsqu'un VPN est actif</strong>, et l'application se réserve le droit de restreindre temporairement les fonctionnalités financées par la publicité tant qu'un <strong>VPN ou DNS privé</strong> est actif, jusqu'à désactivation ou passage à <strong>VIP</strong>.</li>
+        </ul>
+
+        <h2>8. Abonnements VIP, facturation et remboursements</h2>
+        <ul>
+          <li>L'abonnement <strong>VIP</strong> supprime les publicités et débloque les fonctionnalités payantes sans annonces récompensées ni restrictions VPN liées aux pubs (il n'inclut pas de crédits gratuits auprès des fournisseurs IA tiers nécessitant votre propre clé).</li>
+          <li><strong>Formules disponibles :</strong> abonnement <strong>mensuel</strong> ou <strong>annuel</strong> à renouvellement automatique via <strong>Google Play</strong>, sauf résiliation depuis vos abonnements Google Play au moins 24 heures avant l'échéance.</li>
+          <li>La facturation, les taxes et les annulations sont gérées par <strong>Google Play</strong> (via RevenueCat). Tout remboursement relève exclusivement de la politique de <strong>Google Play</strong> ; aucun remboursement n'est dû en cas de résiliation pour violation des présentes conditions.</li>
+        </ul>
+
+        <h2>9. Suspension, résiliation et évolution du service</h2>
+        <ul>
+          <li>Nous nous réservons le droit de modifier, limiter ou interrompre toute fonctionnalité ou de suspendre/supprimer tout compte en cas de violation des présentes conditions ou de risque pour la sécurité du service.</li>
+          <li>Vous pouvez à tout moment <strong>récupérer votre mot de passe</strong> ou <strong>supprimer définitivement votre compte</strong> dans les paramètres de l'application ou via :<br />
+            <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=fr">https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=fr</a>
+          </li>
+        </ul>
+
+        <h2>10. Exclusion de garanties et limitation de responsabilité</h2>
+        <ul>
+          <li>L'application est fournie « <strong>en l'état</strong> » et « <strong>selon disponibilité</strong> », sans garantie de fonctionnement ininterrompu ni de disponibilité permanente des services tiers (Supabase, Google Play, AdMob, flux RSS, fournisseurs IA).</li>
+          <li>Dans toute la mesure permise par la loi, l'application ne saurait être tenue responsable des dommages indirects, pertes de données, manques à gagner ou décisions prises sur la base du contenu ou des réponses IA.</li>
+          <li>Vous acceptez d'assumer la responsabilité des conséquences résultant de toute violation de ces conditions ou des droits de tiers.</li>
+        </ul>
+
+        <h2>11. Modifications et contact</h2>
+        <p>Nous pouvons modifier ces Conditions d'utilisation à tout moment ; la poursuite de l'utilisation vaut acceptation des conditions révisées.<br />
+        Pour toute question juridique ou réclamation relative aux droits :<br />
+        <strong>E-mail :</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a></p>
+      </section>
+
+      <!-- ENGLISH -->
+      <section id="sec-en" class="lang-section" lang="en" dir="ltr">
+        <h1>Terms of Use — Vitalingo Biz 360</h1>
+        <p class="meta">
+          <strong>Last updated:</strong> December 23, 2026<br />
+          <strong>Contact Email:</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a>
+        </p>
+        <p>These Terms of Use form a legally binding agreement between you and <strong>Vitalingo Biz 360</strong>. By downloading, accessing, or creating an account in the app, you confirm that you have read and agree to these Terms and our <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/privacy.html?lang=en">Privacy Policy</a>.</p>
+
+        <h2>1. Eligibility &amp; Scope of License</h2>
+        <ul>
+          <li>You must be at least <strong>13 years old</strong> (or the minimum digital consent age required in your jurisdiction) to use the app.</li>
+          <li>We grant you a <strong>personal, limited, non-exclusive, non-transferable, revocable license</strong> to use the app strictly for personal and educational purposes. You acquire no ownership rights in the software, content, or branding.</li>
+          <li>If you do not agree to any part of these Terms, you must stop using and uninstall the app immediately.</li>
+        </ul>
+
+        <h2>2. Account, Device Limit &amp; User Conduct</h2>
+        <ul>
+          <li>Accounts are authenticated and managed via <strong>Supabase</strong> (email/password or Google Sign-In). You are solely responsible for safeguarding your credentials and all actions taken under your account.</li>
+          <li><strong>Device Limit:</strong> each account is restricted to a <strong>maximum of 3 active devices</strong>. Sharing, renting, selling, or pooling accounts to bypass device caps or VIP subscription limits is strictly prohibited.</li>
+          <li><strong>Public Leaderboard:</strong> you consent to your username, experience points (<strong>XP</strong>), and rank being displayed publicly to other users on the in-app Leaderboard.</li>
+          <li>Impersonation, abusive or reserved usernames, automated bot sign-ups, and artificial manipulation of XP or leaderboard rankings are prohibited.</li>
+        </ul>
+
+        <h2>3. Fair Use Limits &amp; Prohibited Activities</h2>
+        <p>To protect service stability and platform integrity, you strictly agree NOT to:</p>
+        <ul>
+          <li>Copy, modify, decompile, disassemble, reverse engineer the app, or attempt to extract source code or security keys.</li>
+          <li>Use bots, scrapers, or automated scripts to harvest or mass-download questions, posts, books, or databases.</li>
+          <li>Interfere with backend infrastructure, disable integrity checks, or attempt to bypass access gates, rewarded ads, or VIP entitlement verification.</li>
+          <li>Submit unlawful, defamatory, hateful, abusive, or infringing content through AI chat or analysis features.</li>
+        </ul>
+
+        <h2>4. Educational Content, AI Outputs &amp; Professional Disclaimer</h2>
+        <ul>
+          <li>The app provides <strong>posts, quiz questions, educational books, and flashcards</strong> focused on <strong>language learning and economics</strong> strictly for <strong>educational and informational support</strong>.</li>
+          <li>Part of the educational content is generated, translated, or prepared using <strong>artificial intelligence</strong>, and interactive features (AI explanation chat, translation, and the <strong>PDF reader AI Camera</strong>) produce automated responses.</li>
+          <li><strong>Accuracy Limits:</strong> you acknowledge that AI outputs may occasionally contain inaccuracies, omissions, or misinterpretations—especially if a captured viewport or excerpt is blurry or cropped.</li>
+          <li><strong>No Professional Advice:</strong> no app content or AI output constitutes formal legal, tax, financial, or accounting advice. Always verify critical matters with official regulations or qualified professionals.</li>
+        </ul>
+
+        <h2>5. Interactive AI Features &amp; User-Provided API Keys (BYOK)</h2>
+        <ul>
+          <li>When using AI or translation features with your own API key (such as Google Gemini, OpenAI, Groq, Anthropic, or a custom HTTPS provider):
+            <ul>
+              <li>You bear sole legal and financial responsibility for your API usage, rate limits, quotas, any fees charged by that third-party provider, and compliance with their terms of service.</li>
+              <li>We do not guarantee uninterrupted availability, speed, or free access from any external AI provider.</li>
+              <li>Your API keys are encrypted and stored locally on your device only; we are not liable for exposure resulting from rooted/compromised devices or disclosure to third parties.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2>6. Books, News &amp; Job Offers (Third-Party Content Boundaries)</h2>
+        <ul>
+          <li><strong>Books &amp; Library:</strong> books available in the app are stated to be authorized for commercial and educational library use; your license is limited to in-app reading and study without unauthorized commercial redistribution. Copyright holders may contact <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a> for review or takedown.</li>
+          <li><strong>News &amp; Job Offers (RSS):</strong> news and remote job listings are fetched from public RSS feeds with clear source attribution. The app acts solely as an informational aggregator, is not a news publisher, employer, or recruiter, does not verify listings, and assumes no responsibility for external websites or third-party interactions.</li>
+        </ul>
+
+        <h2>7. Advertising &amp; VPN / Private DNS Usage Limits</h2>
+        <ul>
+          <li>Free features are supported by <strong>Google AdMob</strong> advertising (banners and rewarded ads).</li>
+          <li>Ad-click fraud and any attempt to bypass rewarded ads or tamper with ad controls are prohibited.</li>
+          <li><strong>VPN &amp; Private DNS Restrictions:</strong> to protect ad compliance and prevent invalid traffic for standard (non-VIP) users, <strong>the app does not display ads when a VPN is active</strong> and reserves the right to temporarily restrict ad-supported features while a <strong>VPN or Private DNS</strong> is active, until disabled or upgraded to <strong>VIP</strong>.</li>
+        </ul>
+
+        <h2>8. VIP Subscriptions, Billing &amp; Refunds</h2>
+        <ul>
+          <li><strong>VIP plans</strong> remove ads and unlock ad-gated app features without rewarded ads or ad-related VPN restrictions (VIP does not include paid usage credits for external third-party AI APIs that require your own key).</li>
+          <li><strong>Available Plans:</strong> <strong>Monthly</strong> or <strong>Annual</strong> subscriptions auto-renew through <strong>Google Play</strong> unless canceled via your Google Play subscription settings at least 24 hours before the current billing period ends.</li>
+          <li>Billing, taxes, renewals, and cancellations are handled directly by <strong>Google Play</strong> (technically managed via RevenueCat). Refunds are governed exclusively by <strong>Google Play's refund policies</strong>; no refunds apply to prior billing cycles or accounts terminated for violating these Terms.</li>
+        </ul>
+
+        <h2>9. Service Changes, Suspension &amp; Termination</h2>
+        <ul>
+          <li>We reserve the right to modify, limit, or discontinue any free or optional feature, adjust usage limits, or suspend/terminate accounts that violate these Terms or pose a security risk.</li>
+          <li>You may <strong>recover your password</strong> or <strong>permanently delete your account</strong> anytime inside the app settings or via:<br />
+            <a href="https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=en">https://vitalingobiz-dev.github.io/VitalingoBiz360/?lang=en</a>
+          </li>
+        </ul>
+
+        <h2>10. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+        <ul>
+          <li>The app is provided "<strong>as is</strong>" and "<strong>as available</strong>" without warranties of error-free operation or continuous availability of third-party services (including Supabase, Google Play, AdMob, RSS feeds, or external AI APIs).</li>
+          <li>To the maximum extent permitted by applicable law, we are not liable for any indirect, incidental, or consequential damages, data loss, lost opportunities, or decisions made in reliance on app content, AI outputs, or external links.</li>
+          <li>You agree to remain responsible for any losses or claims arising from your breach of these Terms or infringement of third-party rights.</li>
+        </ul>
+
+        <h2>11. Changes &amp; Contact</h2>
+        <p>We may update these Terms of Use at any time; continued use after updates takes effect constitutes acceptance.<br />
+        For legal notices, copyright inquiries, or support:<br />
+        <strong>Email:</strong> <a href="mailto:vitalingobiz@gmail.com">vitalingobiz@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer>&copy; 2026 Vitalingo Biz 360</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var supported = ["ar", "fr", "en"];
+      if (!supported.includes(lang)) lang = "ar";
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.querySelectorAll(".lang-section").forEach(function (el) {
+        el.classList.toggle("active", el.id === "sec-" + lang);
+      });
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+    }
+    var params = new URLSearchParams(window.location.search);
+    var urlLang = (params.get("lang") || "").toLowerCase();
+    if (["ar", "fr", "en"].includes(urlLang)) {
+      setLang(urlLang);
+    }
+  </script>
+</body>
+</html>
